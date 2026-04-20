@@ -1,0 +1,6 @@
+@RolDiceAPI_HostAddress = http://localhost:5191
+
+GET {{RolDiceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
